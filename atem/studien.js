@@ -25,21 +25,23 @@ const BELEG = {
 
 const BEFUNDE = {
   whm: {
-    fazit: 'Spürbare Kurzzeiteffekte auf Energie und Stress, eindrucksvolle Laborbefunde zum Immunsystem. Ob daraus langfristig Gesundheit wird, ist offen.',
+    fazit: 'Direkt nach dem Üben fühlen sich viele wacher und klarer, und im Labor dämpft die Methode Entzündungen. Ob daraus langfristig Gesundheit wird, ist offen.',
     dafuer: [
       ['404 gesunde Erwachsene übten 29 Tage die Wim-Hof-Methode mit Kälte oder meditierten. Die Wim-Hof-Gruppen berichteten direkt nach dem Üben mehr Energie, Klarheit und Stressbewältigung.', 'fox2025'],
-      ['Trainierte Männer schütteten nach einer Endotoxin-Injektion mehr Adrenalin aus, zeigten weniger Entzündungsbotenstoffe und weniger Grippesymptome.', 'kox2014'],
+      ['12 Freiwillige trainierten 10 Tage Atmung, Kälte und Meditation. Nach einer Endotoxin-Injektion hatten sie mehr Adrenalin, weniger Entzündungsbotenstoffe und weniger Grippesymptome als 12 Untrainierte.', 'kox2014'],
       ['Eine Folgestudie führte den Adrenalinanstieg auf die Atemübung zurück. Kälte allein änderte wenig, beides zusammen dämpfte die Entzündung am stärksten.', 'zwaag2022'],
     ],
     dagegen: [
-      ['15 Tage tägliches Üben veränderten bei jungen Männern weder Blutdruck noch Herzratenvariabilität noch Stress.', 'ketelhut2023'],
-      ['Bei 84 Frauen mit hoher Belastung half die Methode, eine Kontrollgruppe mit langsamer Atmung und warmen Duschen aber ebenfalls.', 'blades2024'],
-      ['Die erste systematische Übersicht fand acht kleine Studien und nennt die Ergebnisse vielversprechend, aber zu unsicher für klare Schlüsse.', 'almahayni2024'],
+      ['Nach den 29 Tagen gab es zwischen Wim Hof und Meditation kaum bleibende Unterschiede. Der Vorteil zeigte sich vor allem direkt nach dem Üben.', 'fox2025'],
+      ['15 Tage tägliches Üben veränderten bei 42 Teilnehmenden weder Blutdruck noch Herzratenvariabilität noch Stress.', 'ketelhut2023'],
+      ['Bei 84 belasteten Frauen sanken Stress und depressive Symptome, mit langsamer Atmung und warmen Duschen aber genauso stark. Nur das Grübeln nahm mit Wim Hof stärker ab.', 'blades2024'],
+      ['Eine systematische Übersicht fand acht kleine Studien. Sie nennt die Ergebnisse zur Entzündung vielversprechend, die Qualität der Studien aber sehr niedrig.', 'almahayni2024'],
     ],
   },
   seufzen: {
     fazit: 'Fünf Minuten am Tag hoben die Stimmung stärker als gleich lange Meditation. Bisher ist das eine einzelne Studie.',
-    dafuer: [['Einen Monat lang täglich fünf Minuten: Die Atemübungen verbesserten die Stimmung mehr als Achtsamkeit, am deutlichsten das zyklische Seufzen. Auch die Atemfrequenz in Ruhe sank.', 'balban2023']],
+    dafuer: [['Einen Monat lang täglich fünf Minuten: Die Atemübungen verbesserten die Stimmung mehr als Achtsamkeit, am deutlichsten das zyklische Seufzen. Auch die Atemfrequenz sank.', 'balban2023'],
+      ['Die Teilnehmenden übten im Schnitt an rund 20 von 28 Tagen. Du musst also nicht perfekt sein.', 'balban2023']],
     dagegen: [['Eine größere Wiederholung der Studie steht noch aus.', null]],
   },
   resonanz: {
@@ -47,9 +49,10 @@ const BEFUNDE = {
     dafuer: [
       ['31 Studien mit 1.133 Personen: Langsames Atmen senkte unmittelbar den systolischen Blutdruck und veränderte die Herzratenvariabilität.', 'shao2024'],
       ['Zwölf Studien mit 785 Personen: Atemarbeit insgesamt senkte Stress leicht bis mittel.', 'fincham2023meta'],
-      ['Zwölf Wochen langsames Atmen senkten Angstwerte. Ob das Ausatmen länger war als das Einatmen, machte keinen deutlichen Unterschied.', 'ratio2025'],
+      ['Zwölf Wochen langsames Atmen senkten bei 100 Personen die Angstwerte. Ob das Ausatmen länger war als das Einatmen, machte keinen deutlichen Unterschied.', 'birdee2023'],
     ],
-    dagegen: [['In einer Studie mit 400 Personen half Atmen mit 5,5 Zügen pro Minute nicht mehr als ein Placebo mit 12 Zügen.', 'fincham2023placebo']],
+    dagegen: [['In einer Studie mit 400 Personen half Atmen mit 5,5 Zügen pro Minute nicht mehr als ein Placebo mit 12 Zügen. Beide Gruppen verbesserten sich.', 'fincham2023placebo'],
+      ['Nach den zwölf Wochen war die Herzratenvariabilität unverändert.', 'birdee2023']],
   },
   box: {
     fazit: 'Beliebt und leicht zu lernen, aber kaum einzeln untersucht. Gut, um sich zu sammeln.',
@@ -60,19 +63,20 @@ const BEFUNDE = {
     fazit: 'Die am breitesten untersuchte Methode hier. Schon fünf bis zehn Minuten am Tag senken Stress messbar, auch per App.',
     dafuer: [
       ['1.458 Beschäftigte: Digitale Meditation senkte Stress nach acht Wochen deutlich gegenüber einer Warteliste. Wer 5 bis 10 Minuten am Tag übte, hatte mehr davon als bei unter 5 Minuten.', 'jama2025'],
-      ['Meditationsneulinge mit App hatten über acht Wochen im Alltag weniger Stress und grübelten weniger.', 'headspace2025'],
+      ['138 Hochschulbeschäftigte: Mit 10 Minuten App-Meditation am Tag sanken Stress und Grübeln im Alltag schon nach zwei Wochen und blieben bis Woche acht niedriger.', 'headspace2025'],
     ],
-    dagegen: [['18 Monate Meditation verlangsamten die Zellalterung nicht, gemessen an der Telomerlänge bei 137 älteren Menschen.', 'agewell2025']],
+    dagegen: [['18 Monate Meditation bremsten die Zellalterung nicht, gemessen an der Telomerlänge in einer Studie mit 137 Menschen ab 65.', 'agewell2025']],
   },
   bodyscan: {
     fazit: 'Kurze geführte Tiefenentspannung verbessert Wohlbefinden und Cortisolverlauf ein wenig. Die Effekte sind klein.',
-    dafuer: [['Zwei Monate Yoga Nidra mit 11 oder 30 Minuten: weniger Cortisol und ein günstigerer Tagesverlauf, dazu kleine Verbesserungen im Befinden.', 'moszeik2025']],
-    dagegen: [['Verglichen mit Musikhören fiel der Vorteil kleiner aus als gegenüber einer Warteliste.', 'moszeik2025']],
+    dafuer: [['Zwei Monate Yoga Nidra: Regelmäßiges Üben ging mit weniger Cortisol und einem günstigeren Tagesverlauf einher. Schon 11 Minuten verbesserten das Befinden gegenüber einer Warteliste.', 'moszeik2025']],
+    dagegen: [['Die Effekte waren sehr klein. Gegenüber Musikhören besserten sich durch die Kurzform nur depressive Symptome etwas.', 'moszeik2025']],
   },
   metta: {
     fazit: 'Gut für Wärme und Milde. Die bekannte Anti-Aging-Schlagzeile steht auf dünnem Eis.',
-    dafuer: [['In einer Studie mit 142 Personen verkürzten sich die Telomere in der Metta-Gruppe über zwölf Wochen nicht deutlich, in den anderen Gruppen teils schon.', 'lenguyen2019']],
-    dagegen: [['Die längere Age-Well-Studie über 18 Monate fand durch Meditation keinen Schutz der Telomere.', 'agewell2025']],
+    dafuer: [['In einer Studie mit 142 Personen verkürzten sich die Telomere über zwölf Wochen in der Metta-Gruppe nicht deutlich, mit Achtsamkeit oder ohne Übung schon.', 'lenguyen2019']],
+    dagegen: [['Andere Forschende haben genau diese Studie öffentlich angezweifelt: Außergewöhnliche Behauptungen brauchen überzeugende Belege.', 'friedman2020'],
+      ['Die längere Age-Well-Studie über 18 Monate fand durch Meditation keinen Schutz der Telomere.', 'agewell2025']],
   },
 };
 
@@ -94,10 +98,11 @@ const QUELLEN = {
   shao2024:      ['Shao u. a. 2024', 'Mindfulness', 'https://link.springer.com/article/10.1007/s12671-023-02294-2'],
   fincham2023meta:    ['Fincham u. a. 2023', 'Scientific Reports, Meta-Analyse', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9828383/'],
   fincham2023placebo: ['Fincham u. a. 2023', 'Scientific Reports, Placebo-Studie', 'https://www.nature.com/articles/s41598-023-49279-8'],
-  ratio2025:     ['Studie zum Atemverhältnis', 'PubMed Central', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10395759/'],
-  jama2025:      ['Digitale Meditation im Beruf 2025', 'JAMA Network Open', 'https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2829186'],
-  headspace2025: ['Headspace-Studie 2025', 'PubMed', 'https://pubmed.ncbi.nlm.nih.gov/40257119/'],
+  birdee2023:    ['Birdee u. a. 2023', 'Complementary Therapies in Medicine', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10395759/'],
+  jama2025:      ['Radin u. a. 2025', 'JAMA Network Open', 'https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2829186'],
+  headspace2025: ['Zawadzki u. a. 2025', 'Annals of Behavioral Medicine', 'https://pubmed.ncbi.nlm.nih.gov/40257119/'],
   moszeik2025:   ['Moszeik u. a. 2025', 'Stress and Health', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080877/'],
-  lenguyen2019:  ['Le Nguyen u. a. 2019', 'Psychoneuroendocrinology', 'https://escholarship.org/content/qt6fh510sx/qt6fh510sx.pdf'],
-  agewell2025:   ['Age-Well-Studie 2025', 'Biological Psychiatry: GOS', 'https://discovery.ucl.ac.uk/id/eprint/10207469/'],
+  lenguyen2019:  ['Le Nguyen u. a. 2019', 'Psychoneuroendocrinology', 'https://pubmed.ncbi.nlm.nih.gov/31185369/'],
+  friedman2020:  ['Friedman u. a. 2020', 'Psychoneuroendocrinology', 'https://pubmed.ncbi.nlm.nih.gov/31455579/'],
+  agewell2025:   ['Kaliman u. a. 2025', 'Biological Psychiatry: GOS', 'https://discovery.ucl.ac.uk/id/eprint/10207469/'],
 };

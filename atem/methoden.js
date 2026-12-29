@@ -362,7 +362,7 @@ const WARUM = {
   resonanz: 'Langsames Atmen senkt den Blutdruck, zumindest kurzfristig.',
   box: 'Vier ruhige Seiten, um dich zu sammeln.',
   achtsamkeit: 'Die am besten untersuchte Meditation gegen Stress.',
-  bodyscan: 'Elf Minuten am Tag reichten in einer Studie für messbare Effekte.',
+  bodyscan: 'Elf Minuten am Tag brachten in einer Studie kleine, messbare Effekte.',
   metta: 'Trainiert Wärme und Milde, auch mit dir selbst.',
 };
 
